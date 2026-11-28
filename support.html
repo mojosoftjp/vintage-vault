@@ -164,9 +164,14 @@
             line-height: 1.8;
         }
 
-        .page-content ul {
+        .page-content ul,
+        .page-content ol {
             padding-left: 1.5rem;
             margin-bottom: 1rem;
+        }
+
+        .faq-answer li {
+            margin-bottom: 0.4rem;
         }
 
         .page-content a {
@@ -404,6 +409,13 @@
                     <p><span class="lang-en">Long-press any photo to set it as your custom splash screen when the app launches.</span><span class="lang-ja">写真を長押しして、アプリ起動時のスプラッシュ画面に設定できます。</span></p>
                 </div>
             </div>
+            <div class="feature-item">
+                <span class="feature-icon">⌚</span>
+                <div class="feature-text">
+                    <h4><span class="lang-en">Apple Watch Wallpaper</span><span class="lang-ja">Apple Watch の壁紙</span></h4>
+                    <p><span class="lang-en">Tap Update Album in Settings to save the first photo of each item to an album in Photos, then choose that album on the Photos watch face. See the FAQ below for step-by-step instructions.</span><span class="lang-ja">設定で「アルバムを更新」をタップすると、各機材の 1 枚目の写真が写真アプリのアルバムに保存されます。このアルバムを Apple Watch の「写真」文字盤で選べば、機材の写真が文字盤の背景になります。詳しい手順は下の「よくある質問」をご覧ください。</span></p>
+                </div>
+            </div>
         </div>
 
         <h2><span class="lang-en">Frequently Asked Questions</span><span class="lang-ja">よくある質問</span></h2>
@@ -415,7 +427,7 @@
 
         <div class="faq-item">
             <div class="faq-question"><span class="lang-en">Is my data backed up?</span><span class="lang-ja">データはバックアップされますか？</span></div>
-            <p class="faq-answer"><span class="lang-en">Currently, all data is stored locally on your device. If you uninstall the app, your data will be deleted. We recommend keeping your own photo backups. Cloud sync is planned for a future update.</span><span class="lang-ja">現在、すべてのデータは端末内にローカル保存されています。アプリをアンインストールするとデータは削除されます。写真のバックアップを取っておくことをお勧めします。クラウド同期は今後のアップデートで対応予定です。</span></p>
+            <p class="faq-answer"><span class="lang-en">Currently, all data is stored locally on your device. If you uninstall the app, your data will be deleted. Photos saved to the "VINTAGE VAULT" album for your Apple Watch stay in the Photos app, but they are only copies of each item's first photo made for the watch face, not a backup of your collection. If you reinstall the app, Update Album creates a new "VINTAGE VAULT" album; delete the old album and its photos in the Photos app if you don't need them. We recommend keeping your own photo backups. Cloud sync is planned for a future update.</span><span class="lang-ja">現在、すべてのデータは端末内にローカル保存されています。アプリをアンインストールするとデータは削除されます。Apple Watch 用にアルバム「VINTAGE VAULT」へ保存した写真は写真アプリに残りますが、各機材の 1 枚目の写真を文字盤用に加工したコピーなので、コレクションのバックアップにはなりません。アプリを入れ直してから「アルバムを更新」をタップすると新しいアルバム「VINTAGE VAULT」が作られるので、不要であれば写真アプリで古いアルバムとその写真を削除してください。写真のバックアップを取っておくことをお勧めします。クラウド同期は今後のアップデートで対応予定です。</span></p>
         </div>
 
         <div class="faq-item">
@@ -431,6 +443,27 @@
         <div class="faq-item">
             <div class="faq-question"><span class="lang-en">What's the random splash feature?</span><span class="lang-ja">ランダムスプラッシュ機能とは？</span></div>
             <p class="faq-answer"><span class="lang-en">When enabled in Settings, the app will randomly select one of your gear photos to display on the launch screen each time you open the app. It's a fun way to rediscover your collection!</span><span class="lang-ja">設定で有効にすると、アプリ起動時にコレクションの写真をランダムに選んでスプラッシュ画面に表示します。コレクションを再発見する楽しい機能です！</span></p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question"><span class="lang-en">How do I show my gear photos on my Apple Watch face?</span><span class="lang-ja">機材の写真を Apple Watch の文字盤に表示するには？</span></div>
+            <div class="faq-answer">
+                <ol>
+                    <li><span class="lang-en">In the app's Settings, under Apple Watch Wallpaper, tap Update Album. The first photo of each item is saved to the "VINTAGE VAULT" album in Photos.</span><span class="lang-ja">アプリの設定画面の「Apple Watch の壁紙」で「アルバムを更新」をタップします。各機材の 1 枚目の写真が、写真アプリのアルバム「VINTAGE VAULT」に保存されます。</span></li>
+                    <li><span class="lang-en">In the Apple Watch app on your iPhone, tap Face Gallery, then tap Photos. Choose a style if asked.</span><span class="lang-ja">iPhone の Apple Watch アプリで「文字盤ギャラリー」→「写真」の順にタップします。スタイルを選ぶ画面が出たら、好きなスタイルを選びます。</span></li>
+                    <li><span class="lang-en">Tap Shuffle, tap Collection, choose "VINTAGE VAULT", then tap Continue.</span><span class="lang-ja">「シャッフル」→「コレクション」→「VINTAGE VAULT」の順に選び、「続ける」をタップします。</span></li>
+                    <li><span class="lang-en">Tap Add.</span><span class="lang-ja">「追加」をタップします。</span></li>
+                </ol>
+                <p><span class="lang-en">With Shuffle, the face shows up to 16 photos from the album each day.</span><span class="lang-ja">シャッフルでは、アルバムから毎日 16 枚までが表示されます。</span></p>
+                <p><span class="lang-en">If you don't see Shuffle (watchOS 10), set Content to Synced Album instead of step 3, then tap Add. Then go to My Watch &gt; Photos &gt; Sync Album and choose "VINTAGE VAULT".</span><span class="lang-ja">「シャッフル」が見当たらない場合（watchOS 10）は、手順 3 の代わりに「コンテンツ」を「同期されているアルバム」にして、「追加」をタップします。次に「マイウォッチ」→「写真」→「アルバムを同期」で「VINTAGE VAULT」を選んでください。</span></p>
+                <p><span class="lang-en">If no photos appear, go to My Watch &gt; Photos &gt; Sync Album and choose "VINTAGE VAULT". Choosing an album in Sync Album replaces the album currently synced to your watch.</span><span class="lang-ja">写真が出ないときは、「マイウォッチ」→「写真」→「アルバムを同期」で「VINTAGE VAULT」を選んでください。「アルバムを同期」でアルバムを選ぶと、それまで同期していたアルバムと入れ替わります。</span></p>
+                <p><span class="lang-en">When you add or delete gear, change an item's first photo, or switch between Show Whole Photo and Fill Screen, tap Update Album again to refresh the album. Until you do, photos of deleted gear stay in the album.</span><span class="lang-ja">機材を追加・削除したり、1 枚目の写真や表示方法（「全体を表示」「画面いっぱい」）を変えたりしたときは、もう一度「アルバムを更新」をタップすると反映されます。それまでは、削除した機材の写真もアルバムに残ります。</span></p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question"><span class="lang-en">Why does the Apple Watch Wallpaper feature need full access to my photo library?</span><span class="lang-ja">Apple Watch の壁紙機能で、写真へのフルアクセスが必要なのはなぜですか？</span></div>
+            <p class="faq-answer"><span class="lang-en">The app needs it to find the copies it saved, so it can replace or delete them later. It doesn't read, change, or delete any of your other photos, and iOS asks for your confirmation before any copy is deleted. If you don't allow it, the old copy is only removed from the album and stays in your library. The first time you tap Update Album, iOS asks for access. Allow full access (limited access isn't enough). If you chose another option, the app shows a message: tap Open Settings, then allow full access to Photos.</span><span class="lang-ja">アプリが保存したコピーを見つけて、あとで差し替えたり削除したりするためです。それ以外の写真を読み込んだり、変更・削除したりすることはありません。コピーを削除するときは、iOS が確認を表示します。許可しなかった場合、古いコピーはアルバムから外れるだけで、写真ライブラリには残ります。初めて「アルバムを更新」をタップすると、iOS がアクセスの許可を求めます。フルアクセスを許可してください（制限付きのアクセスでは使えません）。ほかの選択肢を選んだ場合はアプリにメッセージが出るので、「設定を開く」をタップして、写真へのフルアクセスを許可してください。</span></p>
         </div>
 
         <div class="faq-item">
@@ -450,8 +483,8 @@
 
         <h2><span class="lang-en">App Information</span><span class="lang-ja">アプリ情報</span></h2>
         <ul>
-            <li><strong><span class="lang-en">Version:</span><span class="lang-ja">バージョン:</span></strong> 1.0</li>
-            <li><strong><span class="lang-en">Requires:</span><span class="lang-ja">対応OS:</span></strong> iOS 17.0<span class="lang-en"> or later</span><span class="lang-ja">以降</span></li>
+            <li><strong><span class="lang-en">Version:</span><span class="lang-ja">バージョン:</span></strong> 1.4</li>
+            <li><strong><span class="lang-en">Requires:</span><span class="lang-ja">対応OS:</span></strong> iOS 17.6<span class="lang-en"> or later</span><span class="lang-ja">以降</span></li>
             <li><strong><span class="lang-en">Size:</span><span class="lang-ja">サイズ:</span></strong> <span class="lang-en">Varies (depends on your collection)</span><span class="lang-ja">可変（コレクションにより異なります）</span></li>
             <li><strong><span class="lang-en">Languages:</span><span class="lang-ja">対応言語:</span></strong> <span class="lang-en">English, Japanese</span><span class="lang-ja">英語、日本語</span></li>
         </ul>

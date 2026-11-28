@@ -158,6 +158,10 @@
             color: var(--gold);
         }
 
+        .page-content h2[id] {
+            scroll-margin-top: 6rem;
+        }
+
         .page-content p, .page-content li {
             color: var(--gray);
             margin-bottom: 1rem;
@@ -267,7 +271,7 @@
         <p class="last-updated"><span class="lang-en">Last updated: November 2026</span><span class="lang-ja">最終更新: 2026年11月</span></p>
 
         <div class="highlight-box">
-            <p><span class="lang-en"><strong>VINTAGE VAULT respects your privacy.</strong> We do not collect, store, or share any personal information. Your data stays on your device.</span><span class="lang-ja"><strong>VINTAGE VAULTはあなたのプライバシーを尊重します。</strong>個人情報の収集、保存、共有は一切行いません。データはすべてお使いの端末内に保管されます。</span></p>
+            <p><span class="lang-en"><strong>VINTAGE VAULT respects your privacy.</strong> We do not collect, store, or share any personal information. Your data stays on your device. For copies of gear photos you choose to save to the Photos app for Apple Watch, see <a href="#photo-access">Photo Access</a> below.</span><span class="lang-ja"><strong>VINTAGE VAULTはあなたのプライバシーを尊重します。</strong>個人情報の収集、保存、共有は一切行いません。データはお使いの端末内に保管されます。Apple Watch 用に写真アプリへ保存した機材写真のコピーについては、下記の<a href="#photo-access">「写真へのアクセス」</a>をご覧ください。</span></p>
         </div>
 
         <h2><span class="lang-en">Overview</span><span class="lang-ja">概要</span></h2>
@@ -305,18 +309,28 @@
             <li><span class="lang-en">Never accessible to us or anyone else</span><span class="lang-ja">開発者や他の誰もアクセスできません</span></li>
             <li><span class="lang-en">Completely under your control</span><span class="lang-ja">すべてお客様の管理下にあります</span></li>
         </ul>
-
-        <h2><span class="lang-en">Photo Access</span><span class="lang-ja">写真へのアクセス</span></h2>
         <p>
-            <span class="lang-en">The App requests access to your photo library solely to allow you to select images for your gear collection. We:</span>
-            <span class="lang-ja">本アプリは、コレクションに画像を追加するためにのみ写真ライブラリへのアクセスを要求します：</span>
+            <span class="lang-en">Copies you choose to save to the Photos app with the Apple Watch Wallpaper feature are stored in your photo library, not in the App (see <a href="#photo-access">Photo Access</a>).</span>
+            <span class="lang-ja">Apple Watch の壁紙機能で写真アプリに書き出したコピーは、アプリ内ではなく写真ライブラリに保存されます（<a href="#photo-access">「写真へのアクセス」</a>参照）。</span>
+        </p>
+
+        <h2 id="photo-access"><span class="lang-en">Photo Access</span><span class="lang-ja">写真へのアクセス</span></h2>
+        <p>
+            <span class="lang-en">The App uses your photo library to let you select images for your gear and the splash screen. If you use the Apple Watch Wallpaper feature, it also saves copies of your gear photos to an album in the Photos app. We:</span>
+            <span class="lang-ja">本アプリは、機材やスプラッシュ画面に使う画像を選んでいただくために写真ライブラリを使います。Apple Watch の壁紙機能をお使いの場合は、機材の写真のコピーを写真アプリのアルバムに保存するためにも使います。写真は次のように扱います：</span>
         </p>
         <ul>
-            <li><span class="lang-en">Only access photos you explicitly select</span><span class="lang-ja">お客様が明示的に選択した写真のみにアクセスします</span></li>
+            <li><span class="lang-en">Only read photos you explicitly select</span><span class="lang-ja">読み込むのは、お客様が明示的に選択した写真だけです</span></li>
             <li><span class="lang-en">Store selected photos locally within the App</span><span class="lang-ja">選択された写真はアプリ内にローカル保存されます</span></li>
+            <li><span class="lang-en">Save copies to the "VINTAGE VAULT" album only when you tap Update Album in Settings</span><span class="lang-ja">アルバム「VINTAGE VAULT」へのコピーの保存は、設定画面で「アルバムを更新」をタップしたときだけ行います</span></li>
+            <li><span class="lang-en">Only delete copies the App itself saved (iOS asks you to confirm first), and never change or delete your other photos</span><span class="lang-ja">削除するのは本アプリが保存したコピーだけで（削除の前には iOS が確認を表示します）、それ以外の写真を変更・削除することはありません</span></li>
             <li><span class="lang-en">Never upload photos to any server</span><span class="lang-ja">写真をサーバーにアップロードすることはありません</span></li>
             <li><span class="lang-en">Never share photos with any third party</span><span class="lang-ja">写真を第三者と共有することはありません</span></li>
         </ul>
+        <p>
+            <span class="lang-en">The Apple Watch Wallpaper feature requires full access to your photo library so that the App can keep track of the copies it saved. Once saved, the copies are part of your photo library and are treated like any other photo. For example, they sync to your Apple Watch when you choose the album in the Apple Watch app, and to iCloud if you use iCloud Photos.</span>
+            <span class="lang-ja">Apple Watch の壁紙機能では、保存したコピーを管理するために、写真ライブラリへのフルアクセスが必要です。保存したコピーは写真ライブラリの一部となり、ほかの写真と同じように扱われます。たとえば、Apple Watch アプリでこのアルバムを選ぶと Apple Watch に、iCloud 写真をお使いの場合は iCloud に同期されます。</span>
+        </p>
 
         <h2><span class="lang-en">Advertising</span><span class="lang-ja">広告</span></h2>
         <p>
@@ -337,8 +351,12 @@
         </p>
         <ul>
             <li><span class="lang-en">Deleting individual items within the App</span><span class="lang-ja">アプリ内で個別のアイテムを削除</span></li>
-            <li><span class="lang-en">Uninstalling the App (this will remove all data)</span><span class="lang-ja">アプリをアンインストール（すべてのデータが削除されます）</span></li>
+            <li><span class="lang-en">Uninstalling the App (this will remove all data stored in the App)</span><span class="lang-ja">アプリをアンインストール（アプリ内のすべてのデータが削除されます）</span></li>
         </ul>
+        <p>
+            <span class="lang-en">Copies saved to the "VINTAGE VAULT" album with the Apple Watch Wallpaper feature are part of your photo library, so they are not removed when you delete items or uninstall the App. To remove the copies of deleted items, tap Update Album in Settings and allow the deletion when iOS asks. If you don't allow it, those copies are only taken out of the album and stay in your library, and the App won't ask to delete them again. To remove all copies, delete them in the Photos app: the photos in the "VINTAGE VAULT" album (if you reinstalled the App, there may be more than one album with that name) and any copies that were taken out of the album. Deleting only the album leaves the photos in your library.</span>
+            <span class="lang-ja">Apple Watch の壁紙機能でアルバム「VINTAGE VAULT」に保存したコピーは写真ライブラリの一部のため、アイテムを削除したりアプリをアンインストールしたりしても削除されません。削除したアイテムのコピーは、設定画面で「アルバムを更新」をタップし、iOS の確認で削除を許可すると削除できます。許可しなかった場合、そのコピーはアルバムから外れるだけで写真ライブラリに残り、本アプリが改めて削除を求めることはありません。すべてのコピーを消すには、写真アプリで、アルバム「VINTAGE VAULT」の写真（アプリを入れ直した場合は、同じ名前のアルバムが複数あることがあります）と、アルバムから外れたコピーを削除してください。アルバムだけを削除しても、写真はライブラリに残ります。</span>
+        </p>
 
         <h2><span class="lang-en">Children's Privacy</span><span class="lang-ja">お子様のプライバシー</span></h2>
         <p>
